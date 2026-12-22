@@ -7,7 +7,7 @@ Website for an interior design firm in New Delhi.
 ## Features
 
 - Hero section with typewriter text
-- Project and testimonial carousels
+- Project gallery, with a carousel on phones
 - Services section and enquiry form
 - Responsive layout
 
