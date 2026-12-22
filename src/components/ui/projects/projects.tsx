@@ -24,11 +24,11 @@ import { motion } from 'framer-motion';
 
 const Projects = () => {
   const cards = [
-    {title: 'Red Walls', image: Card1, city: 'New Delhi'},
-    {title: 'Red Walls', image: Card2, city: 'New Delhi'},
-    {title: 'Red Walls', image: Card3, city: 'New Delhi'},
-    {title: 'Red Walls', image: Card4, city: 'New Delhi'},
-    {title: 'Red Walls', image: Card5, city: 'New Delhi'},
+    {title: 'Living Room', image: Card1, city: 'New Delhi'},
+    {title: 'Modular Kitchen', image: Card2, city: 'New Delhi'},
+    {title: 'Open Kitchen', image: Card3, city: 'New Delhi'},
+    {title: 'Family Lounge', image: Card4, city: 'New Delhi'},
+    {title: 'Drawing Room', image: Card5, city: 'New Delhi'},
   ];
   const fadeIn = (direction: string, delay: number) => (
     {
