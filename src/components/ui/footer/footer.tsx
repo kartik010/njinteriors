@@ -25,7 +25,7 @@ const Footer = () => {
             <h1 className=' font-serif italic text-2xl font-medium tracking-wide mb-6 mt-16'>Socials</h1>
             <div className='flex mb-8'><Image src={facebook} alt="Facebook" width={49} height={0}/><h1 className='font-extralight text-2xl font-medium tracking-wide pl-2 pt-2'>Facebook</h1></div>
             <div className='flex mb-8'><Image src={instagram} alt="Instagram" width={49} height={0}/><h1 className='font-extralight text-2xl font-medium tracking-wide pl-2 pt-2'>Instagram</h1></div>
-            <div className='flex'><Image src={linkedin} alt="LinkedIn" width={49} height={0}/><h1 className='font-extralight text-2xl font-medium tracking-wide pl-2 pt-2'>LinkendiIn</h1></div>
+            <div className='flex'><Image src={linkedin} alt="LinkedIn" width={49} height={0}/><h1 className='font-extralight text-2xl font-medium tracking-wide pl-2 pt-2'>LinkedIn</h1></div>
            </div>
         </div>
     </div>
