@@ -14,8 +14,16 @@
 }
 
 .images{
-    width: 40vw;
-    height: 10vh;
+    display: flex;
+    gap: 24px;
+    flex-shrink: 0;
+    margin-left: 48px;
+}
+.images img{
+    width: 172px;
+    height: 274px;
+    object-fit: cover;
+    border-radius: 86px;
 }
 .mobileimg{
     display: none;
